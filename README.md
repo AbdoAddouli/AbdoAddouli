@@ -24,7 +24,8 @@ focus:
   - Apex & Lightning Web Components
   - Salesforce Integrations (REST APIs, OAuth 2.0)
   - Flows, Automation & Data Modeling
-  - Sales Cloud, Service Cloud & Platform Architecture
+  - Sales Cloud, Service Cloud, Experience Cloud & Data Cloud
+  - Agentforce & AI-powered Salesforce solutions
 currently_building:
   - Hands-on Salesforce projects
   - Abdo's Salesforce Academy (12 certification tracks)
