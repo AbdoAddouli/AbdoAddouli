@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0F4C81,100:00A1E0&height=230&section=header&text=Abdelmoumen%20Addouli&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Salesforce%20Developer%20%7C%20Apex%20%E2%80%A2%20LWC%20%E2%80%A2%20Integrations&descAlignY=58&descSize=17&descColor=EAF6FF" alt="header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0F4C81,100:00A1E0&height=230&section=header&text=Abdelmoumen%20Addouli&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Salesforce%20Developer%20%7C%20Consultant%20%7C%20Coach&descAlignY=58&descSize=17&descColor=EAF6FF" alt="header" width="100%" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Live_Site-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://abdoaddouli.github.io/portfolio/)
 [![Academy](https://img.shields.io/badge/Salesforce_Academy-12_Tracks-111827?style=for-the-badge&logo=salesforce&logoColor=00A1E0)](https://abdoaddouli.github.io/Abdo-s-Salesforce-Academy/)
@@ -8,7 +8,7 @@
 
 <br/>
 
-*Building Salesforce solutions that turn complex business processes into clean, scalable experiences.*
+*Helping teams build, optimize, and learn Salesforce — from solution design to hands-on delivery.*
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ```yaml
 name: Abdelmoumen "Abdo" Addouli
-role: Salesforce Developer
+role: Salesforce Developer | Consultant | Coach
 location: Morocco
 focus:
   - Apex & Lightning Web Components
