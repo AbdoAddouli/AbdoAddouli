@@ -42,6 +42,60 @@ const abdo = {
 
 ---
 
+## 🏅 Salesforce Certifications
+
+<div align="center">
+
+<a href="https://www.salesforce.com/trailblazer/abdoaddouli">
+  <img src="https://img.shields.io/badge/Trailhead-Verified_Credentials-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Trailhead" />
+</a>
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="https://img.shields.io/badge/PD__II-2026-0B2E4A?style=flat-square&labelColor=00A1E0&color=0D1117" alt="PDII"/><br/>
+      <b>Platform Developer II</b><br/>
+      <sub>Advanced Apex, architecture & integration patterns</sub>
+    </td>
+    <td align="center" width="220">
+      <img src="https://img.shields.io/badge/PD__I-2026-0B2E4A?style=flat-square&labelColor=00A1E0&color=0D1117" alt="PDI"/><br/>
+      <b>Platform Developer I</b><br/>
+      <sub>Apex, LWC & declarative development</sub>
+    </td>
+    <td align="center" width="220">
+      <img src="https://img.shields.io/badge/AI-2025-0B2E4A?style=flat-square&labelColor=00A1E0&color=0D1117" alt="Agentforce"/><br/>
+      <b>Agentforce Specialist</b><br/>
+      <sub>AI agents, prompt design & Salesforce AI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <img src="https://img.shields.io/badge/ADMIN-2024-0B2E4A?style=flat-square&labelColor=00A1E0&color=0D1117" alt="Admin"/><br/>
+      <b>Administrator</b><br/>
+      <sub>Security, automation & platform configuration</sub>
+    </td>
+    <td align="center" width="220">
+      <img src="https://img.shields.io/badge/ASSOCIATE-2023-0B2E4A?style=flat-square&labelColor=00A1E0&color=0D1117" alt="Associate"/><br/>
+      <b>Associate</b><br/>
+      <sub>Salesforce ecosystem fundamentals</sub>
+    </td>
+    <td align="center" width="220">
+      <br/>
+      <a href="https://www.salesforce.com/trailblazer/abdoaddouli">
+        <img src="https://img.shields.io/badge/View_All-on_Trailhead-111827?style=for-the-badge&logo=salesforce&logoColor=00A1E0" alt="View all"/>
+      </a>
+      <br/><br/>
+      <sub>Full credential details & badges</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
