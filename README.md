@@ -8,7 +8,7 @@
 
 <a href="https://abdoaddouli.github.io/portfolio/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Work-00A1E0?style=for-the-badge" alt="Portfolio"/></a>
 <a href="https://abdoaddouli.github.io/Abdo-s-Salesforce-Academy/"><img src="https://img.shields.io/badge/🎓_Academy-Explore_12_Tracks-0D1117?style=for-the-badge" alt="Academy"/></a>
-<a href="https://www.salesforce.com/trailblazer/aaddouli1"><img src="https://img.shields.io/badge/☁️_Trailhead-My_Profile-00A1E0?style=for-the-badge" alt="Trailhead"/></a>
+<a href="https://www.salesforce.com/trailblazer/abdoaddouli"><img src="https://img.shields.io/badge/☁️_Trailhead-My_Profile-00A1E0?style=for-the-badge" alt="Trailhead"/></a>
 
 </div>
 
@@ -193,7 +193,7 @@ Open to Salesforce Developer opportunities, consulting collaborations, and coach
 
 <a href="https://abdoaddouli.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" /></a>
 <a href="https://abdoaddouli.github.io/Abdo-s-Salesforce-Academy/"><img src="https://img.shields.io/badge/Academy-0D1117?style=for-the-badge&logo=salesforce&logoColor=00A1E0" /></a>
-<a href="https://www.salesforce.com/trailblazer/aaddouli1"><img src="https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" /></a>
+<a href="https://www.salesforce.com/trailblazer/abdoaddouli"><img src="https://img.shields.io/badge/Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" /></a>
 
 <br/><br/>
 
