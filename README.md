@@ -9,6 +9,8 @@
 <a href="https://abdoaddouli.github.io/portfolio/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Work-00A1E0?style=for-the-badge" alt="Portfolio"/></a>
 <a href="https://abdoaddouli.github.io/Abdo-s-Salesforce-Academy/"><img src="https://img.shields.io/badge/🎓_Academy-Explore_12_Tracks-0D1117?style=for-the-badge" alt="Academy"/></a>
 <a href="https://www.salesforce.com/trailblazer/abdoaddouli"><img src="https://img.shields.io/badge/☁️_Trailhead-My_Profile-00A1E0?style=for-the-badge" alt="Trailhead"/></a>
+<a href="https://www.linkedin.com/in/abdelmoumen-addouli-246285189/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:addouli.abdelmoumen@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -16,7 +18,7 @@
 
 ## 👋 About Me
 
-I'm a **Salesforce Developer, Consultant, and Coach** based in Morocco. I help teams design, build, and understand Salesforce — from clean architecture and automation to integrations and user-friendly experiences.
+I'm a **Salesforce Developer, Consultant, and Coach** based in **Meknes, Morocco**. Arabic native · English fluent · French intermediate. Open to relocation (Morocco / Europe / Gulf / Canada) with employer sponsorship where required. I help teams design, build, and understand Salesforce — from clean architecture and automation to integrations and user-friendly experiences.
 
 <div align="center">
 
@@ -32,10 +34,12 @@ I'm a **Salesforce Developer, Consultant, and Coach** based in Morocco. I help t
 ```js
 const abdo = {
   title: "Salesforce Developer | Consultant | Coach",
-  location: "Morocco",
+  location: "Meknes, Morocco",
+  languages: ["Arabic (native)", "English (fluent)", "French (intermediate)"],
+  openTo: "Relocation — Europe / Gulf / Canada (sponsorship where required)",
   clouds: ["Sales Cloud", "Service Cloud", "Experience Cloud", "Data Cloud"],
   focus: ["Apex", "LWC", "Flows", "Automation", "Integrations", "Agentforce & AI"],
-  building: "Hands-on Salesforce projects + a 12-track certification academy",
+  building: "Hands-on Salesforce projects + a 12-track Salesforce study academy (study roadmaps, not certifications)",
   motto: "Build it well. Make it useful. Teach it clearly."
 };
 ```
@@ -112,7 +116,7 @@ const abdo = {
     </td>
     <td width="50%" valign="top">
       <h3>🛢️ PowerShot</h3>
-      <p>Oil & gas field operations platform with offline mobile inspections, maintenance, and safety approvals.</p>
+      <p>End-to-end Oil & Gas platform (31 objects, 60 Apex classes, 15 LWC): Agentforce operations assistant (8 GenAI functions, 12 plugins), SCADA/PI telemetry via HMAC-SHA256 REST, Experience Cloud JV Partner Portal, 20 permission sets.</p>
       <p>
         <img src="https://img.shields.io/badge/LWC-00A1E0?style=flat-square" />
         <img src="https://img.shields.io/badge/Apex-00A1E0?style=flat-square" />
@@ -124,7 +128,7 @@ const abdo = {
   <tr>
     <td width="50%" valign="top">
       <h3>🔗 GTM ↔ Salesforce</h3>
-      <p>E-commerce marketing automation with lead capture, smart segmentation, and ROI tracking.</p>
+      <p>Salesforce DX package (API v66) provisioning GTM containers + GA4 properties/pixels per store: Store__c model, async Queueable pipeline, OAuth 2.0 Named Credentials, LWC Store Manager + provisioning wizard, GA4 events dashboard, 85–95% test coverage.</p>
       <p>
         <img src="https://img.shields.io/badge/REST_API-1f2937?style=flat-square" />
         <img src="https://img.shields.io/badge/Apex-00A1E0?style=flat-square" />
@@ -134,7 +138,7 @@ const abdo = {
     </td>
     <td width="50%" valign="top">
       <h3>💳 QuickBooks ↔ Salesforce</h3>
-      <p>Invoice sync integration built with OAuth 2.0, Named Credentials, and resilient callouts.</p>
+      <p>Bidirectional Product/Account-Contact sync with QuickBooks Online via REST + OAuth 2.0 token lifecycle, External ID tracking (Visualforce + Apex).</p>
       <p>
         <img src="https://img.shields.io/badge/OAuth_2.0-1f2937?style=flat-square" />
         <img src="https://img.shields.io/badge/Apex-00A1E0?style=flat-square" />
@@ -146,7 +150,7 @@ const abdo = {
   <tr>
     <td width="50%" valign="top">
       <h3>🎫 Zendesk ↔ Salesforce</h3>
-      <p>Bidirectional ticket sync between Salesforce Cases and Zendesk for near-real-time support.</p>
+      <p>Salesforce Case → Zendesk ticket creation via thin-trigger Apex handler, @future callouts, HTTP Basic Auth, priority/requester mapping.</p>
       <p>
         <img src="https://img.shields.io/badge/REST-1f2937?style=flat-square" />
         <img src="https://img.shields.io/badge/Webhooks-1f2937?style=flat-square" />
@@ -178,10 +182,10 @@ const abdo = {
 ## 🎓 Abdo's Salesforce Academy
 
 <div align="center">
-  <h3>A free, interactive platform for mastering Salesforce certifications</h3>
+  <h3>A free, interactive study platform — 12 study roadmaps (not certifications)</h3>
   <p>Built from scratch to make learning structured, practical, and motivating.</p>
 
-  <img src="https://img.shields.io/badge/12-Certification_Tracks-00A1E0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/12-Study_Roadmaps-00A1E0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/196-Phases-0D1117?style=for-the-badge" />
   <img src="https://img.shields.io/badge/956-Quiz_Questions-00A1E0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/677-Lessons-0D1117?style=for-the-badge" />
@@ -241,7 +245,7 @@ const abdo = {
 
 ### Let’s build something meaningful on Salesforce.
 
-Open to Salesforce Developer opportunities, consulting collaborations, and coaching.
+Open to Salesforce Developer / Consultant opportunities, consulting collaborations, and coaching. Based in Meknes, Morocco — open to relocation with sponsorship where required.<br/><br/>📧 <a href="mailto:addouli.abdelmoumen@gmail.com">addouli.abdelmoumen@gmail.com</a> · 💼 <a href="https://www.linkedin.com/in/abdelmoumen-addouli-246285189/">LinkedIn</a> · 🌐 <a href="https://abdoaddouli.github.io/portfolio/">Portfolio</a>
 
 <br/>
 
